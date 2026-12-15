@@ -1,0 +1,9 @@
+# Liste indicative issue du ZIP : versions exactes à renseigner depuis les environnements originaux.
+numpy
+pandas
+scipy
+matplotlib
+opencv-python
+pingouin
+deeplabcut
+mmpose
