@@ -1,0 +1,21 @@
+{
+  "title": "Estimation monocaméra de la cinématique de l'épaule par apprentissage profond – code de la thèse",
+  "upload_type": "software",
+  "description": "Code et configurations associés à la thèse de doctorat de Maxime Perek (LIBM, Université Claude Bernard Lyon 1) : estimation de dix repères anatomiques de l'épaule et des angles plans huméro-thoracique, scapulo-thoracique et scapulo-huméral à partir d'une seule image postérieure. Les modèles et données individuelles ne sont pas inclus.",
+  "creators": [
+    {
+      "name": "Perek, Maxime",
+      "affiliation": "LIBM, UR 7424, Université Claude Bernard Lyon 1"
+    }
+  ],
+  "keywords": [
+    "shoulder kinematics",
+    "scapula",
+    "markerless motion capture",
+    "pose estimation",
+    "deep learning"
+  ],
+  "license": "MIT",
+  "language": "fra",
+  "access_right": "open"
+}
