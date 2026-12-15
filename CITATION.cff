@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce code, merci de citer la thèse et les publications associées."
+title: "Estimation monocaméra de la cinématique de l'épaule par apprentissage profond – code de la thèse"
+type: software
+authors:
+  - family-names: Perek
+    given-names: Maxime
+    affiliation: "LIBM, UR 7424, Université Claude Bernard Lyon 1"
+repository-code: "https://github.com/LightMoije/-these-perek-epaule-monocamera"
+license: MIT
+keywords:
+  - shoulder kinematics
+  - scapula
+  - markerless motion capture
+  - pose estimation
+  - deep learning
+  - DeepLabCut
+  - ViTPose
